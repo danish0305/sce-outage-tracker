@@ -1,2 +1,2 @@
 utility,synthetic_id_location,publish_id_UNSTABLE,latitude,longitude,customers_out,reported_problem,cause,crew_status_code,etr_status,etr_utc,etr_raw,first_seen_utc,first_seen_method,minutes_since_first_seen,has_polygon,polygon_vertices,polygon_json,found_at_zoom,directory,publish_utc,retrieved_utc
-coned,40.68449|-73.87447,1,40.68449,-73.87447,1,Partial Outage,Not Supplied,NEW,ETR-NULL,,ETR-NULL,2026-12-19T06:27:24Z,new,0,False,0,,13,2026_12_19_06_22_30,2026-12-19T06:20:00Z,2026-12-19T06:27:24Z
+coned,40.66690|-73.73803,1,40.6669,-73.73803,1,Partial Outage,Not Supplied,DSP,ESTIMATED,2026-12-19T13:30:00Z,2026-12-19T08:30:00-0500,2026-12-19T12:39:17Z,new,0,False,0,,12,2026_12_19_12_35_30,2026-12-19T12:35:00Z,2026-12-19T12:39:17Z
